@@ -1,4 +1,4 @@
-#Home
+# Home
 
 Welcome to the notes wiki!
 thrhrtg
